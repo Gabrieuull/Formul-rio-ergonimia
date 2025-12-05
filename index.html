@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <main>
+        <section class="formularion-section">
+            <h2>Formulario de incrição</h2>
+            <form method="get" action="enviaparabancodedados.php" class="formulario">
+                <fieldset>
+                    <legend>Dados pessoais</legend>
+                    <label for="nome">Nome completo </label>
+                    <input type="text" id="nome" name="nome" required>
+
+                    <label for="email"> E-mail </label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="telefone"> telefone</label>
+                    <input type="tel" id="telefone" name="telefone" required>
+
+                    <label for="idade">idade</label>
+                    <input type="idade" id="idade" name="idade" required>
+
+                    <label for="senha">Senha-</label>
+                    <input type="password" id="senha" name="senha" required>
+
+                    <label for="senha">Confirme sua Senha-</label>
+                    <input type="password" id="senha" name="senha" required>
+
+                </fieldset>
+
+                <fieldset>
+                    <label>1- Qual é a sua postura habitual ao utilizar o computador?</label>
+                    <div class="radio-group">
+                        <input type="radio" id="ergonomia" name="ergonomia" value="Apple Music">
+                        <label for="ergonomia"> Sentado ereto</label>
+
+                        <input type="radio" id="YouTube Music" name="ergonomia" value="YouTube Music">
+                        <label for="YouTube Music"> Inclinado para frente</label>
+
+                        <input type="radio" id="Recostado" name="ergonomia" value="Recostado">
+                        <label for="Recostado"> Recostado na cadeira</label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <label>2- A altura da sua cadeira está ajustada de forma que seus pés fiquem totalmente apoiados no
+                        chão?</label>
+                    <div class="radio-group">
+                        <input type="radio" id="manha" name="resposta" value="sim">
+                        <label for="sim">Sim</label>
+
+                        <input type="radio" id="tarde" name="resposta" value="nao">
+                        <label for="nao">não</label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <label>3- Quais destes itens voçe utiliza no seu ambiente de trabalho?</label>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="manha" name="itens" value="manha">
+                        <label for="manha">Suporte para monitor</label>
+
+                        <input type="checkbox" id="apoio" name="itens" value="tarde">
+                        <label for="manha">Apoio para pés</label>
+
+                        <input type="checkbox" id="cadeira" name="itens" value="noite">
+                        <label for=noite>Cadeira ergonômica</label>
+
+                        <input type="checkbox" id="apoio2" name="itens" value="noite">
+                        <label for=noite> Apoio para punhos</label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <label>4- A tela do seu monitor está posicionada na altura dos olhos?</label>
+                    <div class="radio-group">
+                        <input type="radio" id="sim" name="resposta" value="sim">
+                        <label for="sim">Sim</label>
+
+                        <input type="radio" id="tarde" name="resposta" value="nao">
+                        <label for="nao">não</label>
+                    </div>
+                </fieldset>
+
+
+                <fieldset>
+                    <label>5- Com que frequência você faz pausas para alongamento ou descanso durante o
+                        expediente?</label>
+                    <div class="radio-group">
+                        <input type="radio" id="hora" name="resposta" value="hora">
+                        <label for="hora">A cada hora</label>
+
+                        <input type="radio" id="tarde" name="resposta" value="algumas">
+                        <label for="algumas">Algumas vezes ao dia</label>
+
+                        <input type="radio" id="tarde" name="resposta" value="raramente">
+                        <label for="raramente">Raramente</label>
+                    </div>
+                </fieldset>
+
+
+                <fieldset>
+                    <label>6- Quais práticas você adota para melhorar sua ergonomia?</label>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="ajuste" name="itens" value="ajuste">
+                        <label for="ajuste">Ajustar a altura da cadeira</label>
+
+                        <input type="checkbox" id="pausa" name="itens" value="pausa">
+                        <label for="pausa">Fazer pausas regulares</label>
+
+                        <input type="checkbox" id="alongar" name="itens" value="alongar">
+                        <label for=alongar> Alongar durante o expediente</label>
+
+                        <input type="checkbox" id="tela" name="itens" value="tela">
+                        <label for=tela> Manter a tela na altura dos olhos</label>
+                    </div>
+                </fieldset>
+
+
+                <fieldset>
+                    <label>7- Você sente dores ou desconfortos relacionados à postura (pescoço, costas, punhos) durante
+                        ou após o trabalho??</label>
+                    <div class="radio-group">
+                        <input type="radio" id="frequente" name="resposta" value="frequente">
+                        <label for="frequente">Frequentemente</label>
+
+                        <input type="radio" id="asvezes" name="resposta" value="asvezes">
+                        <label for="asvezes">de vez em quando</label>
+
+                        <input type="radio" id="nunca" name="resposta" value="nunca">
+                        <label for="nunca">Nunca</label>
+
+                    </div>
+                </fieldset>
+
+
+                <fieldset>
+                    <label>8- Quais cuidados você toma para evitar problemas relacionados à visão</label>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="ajustar" name="itens" value="ajustar">
+                        <label for="ajustar">Ajustar o brilho da tela</label>
+
+                        <input type="checkbox" id="filtro" name="itens" value="filtro">
+                        <label for="filtro">Usar filtro de luz azul</label>
+
+                        <input type="checkbox" id="pausas" name="itens" value="pausas">
+                        <label for=pausas>Fazer pausas para descansar os olhos</label>
+
+                        <input type="checkbox" id="distancia" name="itens" value="distancia">
+                        <label for=distancia>Manter distância adequada do monitor</label>
+
+                    </div>
+                </fieldset>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; sla</p>
+    </footer>
+
+</body>
+
+</html>
